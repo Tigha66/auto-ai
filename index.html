@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoAI - AI for Auto Dealers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #7c2d12 50%, #0f172a 100%); }
+    .gradient-text { background: linear-gradient(135deg, #f97316, #f59e0b, #eab308); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .card-glow { box-shadow: 0 0 40px rgba(249, 115, 22, 0.15); }
+    .feature-card { transition: all 0.3s ease; }
+    .feature-card:hover { transform: translateY(-5px); }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+  <nav class="fixed top-0 w-full z-50 bg-gray-950/80 backdrop-blur-lg border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-600 rounded-xl flex items-center justify-center">
+          <i class="fas fa-car text-white"></i>
+        </div>
+        <span class="text-xl font-bold">AutoAI</span>
+      </div>
+      <a href="#contact" class="bg-amber-500 px-5 py-2 rounded-full font-medium hover:bg-amber-400">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="gradient-bg min-h-screen flex items-center justify-center pt-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-amber-500/20 px-4 py-2 rounded-full text-sm mb-8">
+        <span class="w-2 h-2 bg-amber-400 rounded-full animate-pulse"></span>
+        <span>10 AI Agents for Auto Dealers</span>
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold mb-6">Sell More Cars with<br><span class="gradient-text">AI Automation</span></h1>
+      <p class="text-xl text-gray-300 mb-10">Lead capture, inventory management, follow-ups, and more.</p>
+      <a href="#pricing" class="bg-amber-500 text-white px-8 py-4 rounded-full font-bold hover:bg-amber-400">View Pricing</a>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">01 Lead Qualifier</h3><p class="text-gray-400">Instantly qualifies leads - budget, credit, timeline, preferences.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">02 Inventory Lister</h3><p class="text-gray-400">List vehicles on 20+ sites automatically with photos and specs.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">03 Test Drive Scheduler</h3><p class="text-gray-400">Books test drives, manages calendar, sends confirmations.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">04 Trade-In Estimator</h3><p class="text-gray-400">Instant trade-in values based on VIN, mileage, condition.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">05 Finance Calculator</h3><p class="text-gray-400">Generates payment options, compares financing, APR quotes.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">06 Service Reminder</h3><p class="text-gray-400">Sends service reminders, recalls alerts, maintenance schedules.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">07 Review Responder</h3><p class="text-gray-400">Responds to Google, Yelp reviews automatically.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">08流失客户 Follow-Up</h3><p class="text-gray-400">Re-engages past customers for repeat business.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">09 Analytics Dashboard</h3><p class="text-gray-400">Track leads, conversions, inventory turn, revenue.</p></div>
+      <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">10 Social Media Bot</h3><p class="text-gray-400">Posts inventory to Instagram, Facebook, TikTok automatically.</p></div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-24 bg-gray-950">
+    <div class="max-w-4xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+        <h3 class="text-xl font-bold">Starter</h3>
+        <div class="text-4xl font-bold my-4">$199<span class="text-gray-400">/mo</span></div>
+        <ul class="space-y-2 text-gray-300 mb-6"><li>✅ Lead Qualifier</li><li>✅ Test Drive Scheduler</li><li>✅ Review Responder</li></ul>
+        <a href="#contact" class="block text-center bg-gray-700 py-3 rounded-xl font-bold">Get Started</a>
+      </div>
+      <div class="bg-gradient-to-b from-amber-600 to-orange-700 rounded-2xl p-6 border-2 border-amber-400 relative card-glow">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-500 px-4 py-1 rounded-full text-sm font-bold">Popular</div>
+        <h3 class="text-xl font-bold">Professional</h3>
+        <div class="text-4xl font-bold my-4">$399<span class="text-amber-200">/mo</span></div>
+        <ul class="space-y-2 text-white mb-6"><li>✅ All 10 Agents</li><li>✅ Inventory Management</li><li>✅ Priority Support</li></ul>
+        <a href="#contact" class="block text-center bg-white text-amber-700 py-3 rounded-xl font-bold">Get Started</a>
+      </div>
+      <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+        <h3 class="text-xl font-bold">Dealership</h3>
+        <div class="text-4xl font-bold my-4">$799<span class="text-gray-400">/mo</span></div>
+        <ul class="space-y-2 text-gray-300 mb-6"><li>✅ Everything</li><li>✅ Multi-location</li><li>✅ Dedicated Support</li></ul>
+        <a href="#contact" class="block text-center bg-gray-700 py-3 rounded-xl font-bold">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 bg-gradient-to-r from-amber-600 to-orange-500">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">Sell More Cars with AI</h2>
+      <a href="mailto:tigha66@gmail.com?subject=AutoAI%20Consultation" class="inline-block bg-white text-amber-700 px-10 py-4 rounded-full font-bold text-lg">Book Consultation</a>
+    </div>
+  </section>
+
+  <footer class="bg-gray-950 py-8 text-center text-gray-500">
+    <p>© 2026 AutoAI. AI for Auto Dealers.</p>
+  </footer>
+</body>
+</html>
